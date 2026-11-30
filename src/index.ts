@@ -13,7 +13,7 @@
 import { createHmac, randomUUID, timingSafeEqual } from 'node:crypto';
 
 export const DEFAULT_BASE_URL = 'https://api.framera.ai';
-export const VERSION = '1.0.1';
+export const VERSION = '1.0.2';
 
 /* ================================================================== shared types */
 

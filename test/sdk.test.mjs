@@ -248,7 +248,7 @@ test('needs an API key; reads FRAMERA_API_KEY', () => {
   if (saved) process.env.FRAMERA_API_KEY = saved;
   else delete process.env.FRAMERA_API_KEY;
   assert.equal('mode' in client(), false, 'the client has no key mode');
-  assert.equal(VERSION, '1.0.1');
+  assert.equal(VERSION, '1.0.2');
 });
 
 test('models.list returns every product group with real pricing shapes', async () => {
@@ -263,7 +263,7 @@ test('models.list returns every product group with real pricing shapes', async (
   assert.equal(models.audio[0].pricing.per1000Characters, 0.13);
   assert.equal(models.swap[0].maxDurationSeconds, 14);
   assert.equal(last().headers.authorization, `Bearer ${KEY}`);
-  assert.equal(last().headers['user-agent'], 'framera-sdk-js/1.0.1');
+  assert.equal(last().headers['user-agent'], 'framera-sdk-js/1.0.2');
   assert.equal(last().method, 'GET');
 });
 
